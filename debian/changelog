@@ -1,8 +1,9 @@
-camx-nhx (1.0.66+trixie-0qli1~) UNRELEASED; urgency=medium
+camx-nhx (1.0.66+deb14-0qli1~) UNRELEASED; urgency=medium
 
+  [ Qualcomm Camera Team ]
   * New upstream release (261127)
 
- -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Sun, 29 Nov 2026 16:20:06 +0530
+ -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Tue, 08 Dec 2026 12:49:25 +0000
 
 camx-nhx (1.0.51-0qli1) forky; urgency=medium
 
